@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (form) {
         form.addEventListener('submit', (e) => {
             e.preventDefault();
-            alert('¡Formulario enviado con éxito!');
+            alert('¡Formulario extendido enviado con éxito!');
         });
     }
 });
